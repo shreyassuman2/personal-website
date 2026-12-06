@@ -30,4 +30,23 @@
     {{ with $hidden }}<span>+{{ len . }} more:</span>{{ range . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
     <a class="also-all" href="/projects/" data-slide>All projects <span class="arw">→</span></a></p>
 </section>
+
+{{/* Experience: one row per entry in the `experience` front matter of content/_index.md */}}
+{{ with .Params.experience }}
+<section class="work exp wrap" aria-labelledby="exp-title">
+  <h2 id="exp-title" class="label">Experience</h2>
+  <ol class="rows">
+    {{ range . }}
+    <li class="exp-row{{ if .bullets }} has-more{{ end }}"{{ if .bullets }} tabindex="0"{{ end }}>
+      <span class="exp-date">{{ .dates }}</span>
+      <div>
+        <h3 class="exp-role">{{ .role }}<span class="exp-org">{{ .org }}</span></h3>
+        <div class="exp-sum"><p class="row-sum">{{ .summary }}</p></div>
+        {{ with .bullets }}<div class="exp-more"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ol>
+</section>
+{{ end }}
 {{ end }}
