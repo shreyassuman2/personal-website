@@ -3,7 +3,7 @@
   <header class="wrap page-head">
     <a class="back" href="/projects/"><span class="arw">←</span> All projects</a>
     <p class="eyebrow">{{ with .Params.kicker }}{{ . }} · {{ end }}{{ .Date.Format "January 2006" }}</p>
-    <h1 class="display">{{ .Title }}{{ if .Params.titleBoard }}{{ partial "title-board.html" . }}{{ end }}</h1>
+    <h1 class="display">{{ .Title }}</h1>
     <p class="lede">{{ .Params.summary }}</p>
     <p class="project-links">
       {{ with .Params.demo }}<a href="{{ . }}" rel="noopener">{{ $.Params.demoLabel | default "Live demo" }} ↗</a>{{ end }}
@@ -23,7 +23,7 @@
   <figure class="wrap cover cover-video">
     <div class="video-frame">
       <video src="{{ .RelPermalink }}" muted loop playsinline controls preload="metadata" aria-label="{{ $.Title }} demo video"></video>
-      <button class="sound-on" type="button" hidden>Sound on 🔊</button>
+      <button class="sound-on" type="button" hidden>Sound on</button>
     </div>
   </figure>
   {{ else }}

@@ -1,6 +1,5 @@
 {{ define "main" }}
 <section class="hero wrap">
-  <p class="eyebrow"><span class="prompt">&gt;</span> whoami</p>
   <h1 class="display">Shreyas Suman</h1>
   <div class="bio">{{ .Content }}</div>
   <p class="hero-links">
@@ -13,7 +12,7 @@
 
 {{/* Home lists projects as plain rows, in weight order, skipping any with hideOnHome: true; the image cards (all projects) live on the Projects page */}}
 <section class="work wrap" aria-labelledby="work-title">
-  <h2 id="work-title" class="label">// Projects</h2>
+  <h2 id="work-title" class="label">Projects</h2>
   {{ $all := (site.GetPage "/projects").Pages.ByWeight }}
   {{ $hidden := where $all "Params.hideOnHome" true }}
   <ol class="rows">

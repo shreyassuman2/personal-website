@@ -1,7 +1,9 @@
-<header class="site-header wrap">
-  <a class="wordmark" href="/" {{ if .IsHome }}aria-current="page"{{ end }}>Shreyas Suman</a>
-  <nav aria-label="Main">
-    <a href="/projects/">Projects</a>
-    <a href="/about/">About me</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap site-nav">
+    <a class="wordmark" href="/" {{ if .IsHome }}aria-current="page"{{ end }}>Shreyas Suman</a>
+    <nav aria-label="Main">
+      <a href="/projects/" {{ if eq .Section "projects" }}aria-current="page"{{ end }}>Projects</a>
+      <a href="/about/" {{ if eq .Layout "about" }}aria-current="page"{{ end }}>About me</a>
+    </nav>
+  </div>
 </header>

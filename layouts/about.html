@@ -1,47 +1,6 @@
 {{ define "main" }}
 <section class="wrap page-head">
-  <p class="eyebrow"><span class="prompt">&gt;</span> cat about.txt</p>
   <h1 class="display">{{ .Title }}</h1>
   <div class="lede about-intro">{{ .Content }}</div>
-</section>
-
-{{/* Interests as cards, laid out like the project cards; each diagram stands in for the cover */}}
-<section class="wrap about-off" aria-labelledby="off-title">
-  <h2 id="off-title" class="label">// When I'm not coding</h2>
-  <ol class="cards interests">
-    <li class="card interest">
-      <figure class="interest-fig">{{ partial "granular.html" . }}</figure>
-      <div class="card-body">
-        <h3><span class="card-num">01</span>Producing music</h3>
-        <ul class="tags" aria-label="Setup">
-          <li>FL Studio</li>
-          <li>Granular sampler <span class="wip">WIP</span></li>
-        </ul>
-      </div>
-    </li>
-    <li class="card interest">
-      <figure class="interest-fig">{{ partial "poker.html" . }}</figure>
-      <div class="card-body">
-        <h3><span class="card-num">02</span>Playing poker</h3>
-        {{/* Shown by assets/js/poker.js, which builds the live hand picker */}}
-        <button class="card-btn pk-toggle" type="button" aria-expanded="false" hidden>Pick your own hands</button>
-      </div>
-    </li>
-    <li class="card interest">
-      <figure class="interest-fig">{{ partial "chess.html" . }}</figure>
-      <div class="card-body">
-        <h3><span class="card-num">03</span>Chess</h3>
-        {{/* Shown by assets/js/chess.js, which builds the puzzle board */}}
-        <button class="card-btn kt-toggle" type="button" aria-expanded="false" hidden>Try a puzzle</button>
-        <span class="card-note kt-note" hidden>May be buggy on mobile</span>
-      </div>
-    </li>
-    <li class="card interest">
-      <figure class="interest-fig">{{ partial "skate.html" (dict "forces" true) }}</figure>
-      <div class="card-body">
-        <h3><span class="card-num">04</span>Skateboarding</h3>
-      </div>
-    </li>
-  </ol>
 </section>
 {{ end }}

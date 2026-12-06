@@ -8,26 +8,13 @@
 <meta name="description" content="{{ $desc }}">
 <link rel="canonical" href="{{ .Permalink }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/plex-mono-500.woff2" as="font" type="font/woff2" crossorigin>
 
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
-{{ $js := resources.Get "js/nav-transition.js" | minify | fingerprint }}
-<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
-{{ if .Params.titleBoard }}
-{{ $board := resources.Get "js/title-board.js" | minify | fingerprint }}
-<script defer src="{{ $board.RelPermalink }}" integrity="{{ $board.Data.Integrity }}"></script>
-{{ end }}
 {{ if .Params.video }}
 {{ $video := resources.Get "js/demo-video.js" | minify | fingerprint }}
 <script defer src="{{ $video.RelPermalink }}" integrity="{{ $video.Data.Integrity }}"></script>
-{{ end }}
-{{ if eq .Layout "about" }}
-{{ $poker := resources.Get "js/poker.js" | minify | fingerprint }}
-<script defer src="{{ $poker.RelPermalink }}" integrity="{{ $poker.Data.Integrity }}"></script>
-{{ $chess := resources.Get "js/chess.js" | minify | fingerprint }}
-<script defer src="{{ $chess.RelPermalink }}" integrity="{{ $chess.Data.Integrity }}"></script>
 {{ end }}
 
 <meta property="og:type" content="{{ cond .IsHome "website" "article" }}">
