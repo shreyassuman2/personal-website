@@ -6,8 +6,8 @@
     <h1 class="display">{{ .Title }}</h1>
     <p class="lede">{{ .Params.summary }}</p>
     <p class="project-links">
-      {{ with .Params.demo }}<a href="{{ . }}" rel="noopener">{{ $.Params.demoLabel | default "Live demo" }} ↗</a>{{ end }}
-      {{ with .Params.repo }}<a href="{{ . }}" rel="noopener">Source ↗</a>{{ end }}
+      {{ with .Params.demo }}<a href="{{ . }}" rel="noopener">{{ $.Params.demoLabel | default "Live demo" }} ↗&#xFE0E;</a>{{ end }}
+      {{ with .Params.repo }}<a href="{{ . }}" rel="noopener">Source ↗&#xFE0E;</a>{{ end }}
     </p>
   </header>
 
