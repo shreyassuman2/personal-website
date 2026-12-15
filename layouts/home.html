@@ -37,12 +37,16 @@
   <h2 id="exp-title" class="label">Experience</h2>
   <ol class="rows">
     {{ range . }}
-    <li class="exp-row{{ if .bullets }} has-more{{ end }}"{{ if .bullets }} tabindex="0"{{ end }}>
+    <li class="exp-row">
       <span class="exp-date">{{ .dates }}</span>
       <div>
-        <h3 class="exp-role">{{ .role }}<span class="exp-org">{{ .org }}</span></h3>
-        <div class="exp-sum"><p class="row-sum">{{ .summary }}</p></div>
-        {{ with .bullets }}<div class="exp-more"><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+        <h3 class="exp-role">{{ .role }}<span class="visually-hidden">, </span><span class="exp-org">{{ .org }}</span></h3>
+        <p class="row-sum">{{ .summary }}</p>
+        {{/* A native disclosure: opens on click, tap, Enter or Space, and needs no script */}}
+        {{ if .bullets }}<details class="exp-more">
+          <summary><span class="exp-toggle">Details<span class="visually-hidden">: {{ .role }}, {{ .org }}</span></span></summary>
+          <ul>{{ range .bullets }}<li>{{ . }}</li>{{ end }}</ul>
+        </details>{{ end }}
       </div>
     </li>
     {{ end }}
