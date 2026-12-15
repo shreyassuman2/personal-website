@@ -7,6 +7,10 @@ resources/_gen/
 
 # Local only: planning notes and Claude Code skills
 .plans/
-.claude/
+.claude/*
+!.claude/agents/
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/impeccable/
 skills-lock.json
 .vibe-wise/
