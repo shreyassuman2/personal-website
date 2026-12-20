@@ -15,7 +15,7 @@ Two audiences, weighted about equally:
 
 ## Product Purpose
 
-shreyassuman.com is the personal site and portfolio of Shreyas Suman, a freshman at Santa Clara University studying Computer Science and Engineering. It presents his projects and experience.
+shreyassuman.com is the personal site and portfolio of Shreyas Suman, a Computer Science and Engineering student at Santa Clara University. It presents his projects and experience.
 
 Success is a visitor understanding what he has built: reading a project write-up and seeing how he thinks and works.
 

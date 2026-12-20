@@ -22,4 +22,4 @@ experience:
       - Enabled new instructors to teach from day one across all 9 courses by designing a standard curriculum framework
       - Delivered 200+ live online sessions to students across multiple time zones by directing scheduling and operations
 ---
-Freshman at Santa Clara University studying Computer Science and Engineering.
+Computer Science and Engineering student at Santa Clara University.

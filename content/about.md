@@ -1,8 +1,8 @@
 ---
 title: About me
 layout: about
-summary: Freshman at Santa Clara University studying Computer Science and Engineering.
+summary: Computer Science and Engineering student at Santa Clara University.
 ---
-I'm Shreyas, a freshman at Santa Clara University studying Computer Science and Engineering.
+I'm Shreyas, a Computer Science and Engineering student at Santa Clara University.
 
 Feel free to reach out to me at ssuman4 (at) scu (dot) edu.
