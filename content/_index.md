@@ -6,11 +6,12 @@ experience:
   - role: Software Engineer Intern
     org: Stadea Tools
     dates: May 2025 – Sept 2025
-    summary: Built the Java backend and ETL pipeline that automated weekly sales forecasting for a retail store's purchasing, processing 1,000+ transactions a week across 5+ production deployments.
+    summary: Built FLY, a forecasting web app in Python, FastAPI and PostgreSQL that shows sales reps what each of 2,500 customers is likely to reorder each week, and shipped it as an offline PWA for tablets.
     bullets:
-      - Automated weekly sales forecasting for a retail store's purchasing decisions, processing 1,000+ transactions per week, by building the Java backend and an Apache Commons IO ETL pipeline
-      - Shipped 5+ production deployments by collaborating on feature design and code reviews, adding error handling and retry logic so weekly data loads ran reliably
-      - Secured the store's adoption of the tool for weekly purchasing by presenting forecasting results to stakeholders
+      - Gave sales reps a per-customer view of what each of 2,500 customers is likely to reorder each week by building FLY, a forecasting web app, in Python, FastAPI, and PostgreSQL on 110,000+ QuickBooks sales lines
+      - Raised forecast precision from 25% to 32% and recall from 22% to 34% over the first version, backtested on 33 held-out weeks, by building the nightly forecast pipeline in pandas and statsmodels
+      - Kept the app working on tablets with no signal by shipping a React and TypeScript offline PWA backed by IndexedDB, deployed as one Docker image on Render with 56 pytest tests
+      - Secured the store's adoption of FLY for its van routes and storefront by presenting forecasts to stakeholders
   - role: Head of Computer Science Department
     org: Stellar Learning
     dates: Dec 2024 – Jan 2026
