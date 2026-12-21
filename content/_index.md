@@ -8,9 +8,9 @@ experience:
     dates: May 2025 – Sept 2025
     summary: Built a forecasting web app in Python, FastAPI and PostgreSQL that shows sales reps what each of 2,500 customers is likely to reorder each week, and shipped it as an offline PWA for tablets.
     bullets:
-      - Gave sales reps a per-customer view of what each of 2,500 customers is likely to reorder each week by building a forecasting web app in Python, FastAPI, and PostgreSQL on 110,000+ QuickBooks sales lines
+      - Built a forecasting web app in Python, FastAPI, and PostgreSQL that shows sales reps what each of 2,500 customers is likely to reorder each week, drawing on 110,000+ QuickBooks sales lines
       - Raised forecast precision from 25% to 32% and recall from 22% to 34% over the first version, backtested on 33 held-out weeks, by building the nightly forecast pipeline in pandas and statsmodels
-      - Kept the app working on tablets with no signal by shipping a React and TypeScript offline PWA backed by IndexedDB, deployed as one Docker image on Render with 56 pytest tests
+      - Engineered an offline React and TypeScript PWA backed by IndexedDB so the app works on tablets with no signal, deployed as one Docker image on Render with 56 pytest tests
       - Secured the store's adoption of the app for its van routes and storefront by presenting forecasts to stakeholders
   - role: Head of Computer Science Department
     org: Stellar Learning
