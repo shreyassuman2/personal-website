@@ -1,8 +1,5 @@
-<footer class="site-footer wrap">
-  <p>© {{ now.Year }} Shreyas Suman</p>
-  <p class="footer-links">
-    <a href="{{ site.Params.github }}" rel="me noopener">GitHub</a>
-    {{ with site.Params.linkedin }}<a href="{{ . }}" rel="me noopener">LinkedIn</a>{{ end }}
-    {{ if fileExists "static/resume.pdf" }}<a href="/resume.pdf?v=8">Resume</a>{{ end }}
-  </p>
+<footer class="site-footer">
+  <div class="foot-name"><p class="name">Shreyas Suman</p><p>© {{ now.Year }}</p></div>
+  <nav aria-labelledby="foot-pages"><h2 id="foot-pages">Pages</h2><a href="/">Home</a><a href="/projects/">Projects</a><a href="/about/">About me</a></nav>
+  <nav aria-labelledby="foot-out"><h2 id="foot-out">Elsewhere</h2>{{ partial "elsewhere.html" . }}</nav>
 </footer>

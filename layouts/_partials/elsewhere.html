@@ -1,0 +1,4 @@
+{{/* GitHub, LinkedIn and resume links: header (wide screens), home hero (phones) and footer. Resume shows once static/resume.pdf exists. */ -}}
+<a href="{{ site.Params.github }}" rel="me noopener">GitHub</a>
+{{ with site.Params.linkedin }}<a href="{{ . }}" rel="me noopener">LinkedIn</a>{{ end }}
+{{ if fileExists "static/resume.pdf" }}<a href="/resume.pdf?v=8">Resume</a>{{ end }}
