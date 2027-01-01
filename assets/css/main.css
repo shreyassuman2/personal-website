@@ -67,16 +67,10 @@ a { color: inherit; text-decoration: none; }
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
-.display {
-  font-weight: 700;
-  font-size: clamp(2.5rem, 8.5vw, 5.5rem);
-  line-height: 0.92;
-  letter-spacing: -0.045em;
-  text-transform: uppercase;
-  margin: 0;
-}
-/* Project titles keep their own capitals */
-.project .display { font-size: clamp(2.25rem, 8vw, 5rem); line-height: 1; letter-spacing: -0.04em; text-transform: none; }
+/* Page titles: the same large, light, tight Helvetica as the sentence on the home page */
+.display { font-weight: 400; font-size: clamp(2rem, 5vw, 4rem); line-height: 1; letter-spacing: -0.04em; margin: 0; }
+/* A project's own page sets its title bigger and bold */
+.project .display { font-weight: 700; font-size: clamp(2.25rem, 8vw, 5rem); }
 .eyebrow, .label { color: var(--muted); margin: 0 0 1.25rem; font-weight: 400; }
 .lede { font-size: 1.0625rem; line-height: 1.55; color: var(--muted); max-width: 34rem; margin: 1.5rem 0 0; }
 /* Project pages are for reading, so their summary and body use the system font */
@@ -219,8 +213,9 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- Page heads, about ---------- */
 .page-head { padding-block: clamp(2.5rem, 7vh, 4.5rem) 2.5rem; }
-/* Projects page: the title sits a touch higher than the measured match with the home page, where it read as low */
-.page-head-list { margin-top: -0.625rem; }
+/* Projects, About and 404: centred like the home page. Project pages stay left-aligned for reading. */
+main > .page-head { text-align: center; padding-block: clamp(4rem, 15vh, 8.5rem) 2.5rem; }
+main > .page-head .lede { margin-inline: auto; letter-spacing: -0.03em; text-wrap: balance; }
 .about-intro p + p { margin-top: 0.75em; }
 
 /* ---------- Project page ---------- */
@@ -309,7 +304,7 @@ a { color: inherit; text-decoration: none; }
 
   /* Projects page */
   .page-head { padding-block: 2.25rem 1.75rem; }
-  .page-head-list { margin-top: 0; }
+  main > .page-head { padding-block: 3rem 2.25rem; }
   .cards { margin-top: 0; gap: 3.25rem; }
   .tags li { padding: 0.25rem 0.45rem; }
 
