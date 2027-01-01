@@ -10,3 +10,5 @@ hugo server   # preview at localhost:1313
 ```
 
 Projects live in `content/projects/<name>/`. Pushing to `main` deploys.
+
+Link-preview cards live in `assets/og/`. After adding a project or changing its title or kicker, run `node tools/og-cards.mjs` (needs Chrome or Edge) and commit the result.
