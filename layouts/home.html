@@ -1,6 +1,7 @@
 {{ define "main" }}
 <section class="hero wrap">
-  <h1 class="sr">Shreyas Suman</h1>
+  {{/* Phones show the name here; wide screens show it in the header and keep this one for screen readers */}}
+  <h1 class="hero-name">Shreyas Suman</h1>
   <div class="statement">{{ .Content }}</div>
   {{/* Phones only: wide screens have these in the header */}}
   <p class="hero-links">{{ partial "elsewhere.html" . }}</p>
